@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIP Lab 2.0 · Mac 体验版下载</title>
+<link rel="stylesheet" href="./blueprint.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f9;color:#1c2127;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+header{background:white;border-bottom:1px solid #d3d8de}main,nav{width:min(860px,92%);margin:auto}
+nav,.title,.version{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav{height:56px}nav a{color:#215db0;font-weight:650}nav b{color:#8f99a8;font-weight:400}
+main{padding:36px 0 24px}h1,h2,p{margin:0}h1{font-size:32px;line-height:1.3}h2{font-size:19px}
+.intro{margin:12px 0 20px;color:#404854}.version{font-size:13px;color:#5f6b7c}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 10px}
+article.bp6-card{padding:22px}article p{margin:6px 0;color:#404854}article small{font-size:13px;display:block;color:#5f6b7c;margin-bottom:16px}
+article .bp6-button{width:100%;font-weight:600}#status{font-size:14px}section{margin-top:26px;border-top:1px solid #d3d8de;padding-top:18px}
+ol{padding-left:1.5em;margin:8px 0 18px}li{margin:5px 0}footer{font-size:13px;margin:22px 0;color:#5f6b7c}
+@media(max-width:630px){main{padding-top:20px}.grid{grid-template-columns:1fr;gap:12px}article.bp6-card{padding:16px}h1{font-size:27px}}
+</style>
+</head>
+<body class="bp6-ui-text">
+<header><nav><a href="../">RIPLAB 课程首页</a><b>/</b>软件下载</nav></header>
+<main>
+<div class="title"><h1>RIP Lab 2.0</h1><span class="bp6-tag bp6-intent-primary bp6-minimal">Preview 体验版</span></div>
+<p class="intro">旋转倒立摆教学实验平台。无需连接硬件，即可在 Mac 上体验 LQR、MPC、DQN、PPO 和 TD3 仿真，观察数字孪生与实时曲线，尝试强化学习训练。</p>
+<div class="version">2.0.0-dev.6.3 · macOS <span>在  菜单 → 关于本机 中查看芯片或处理器。</span></div>
+<div class="grid">
+<article class="bp6-card"><h2>Apple Silicon</h2><p>Apple M 系列 · macOS 14.0 及以上</p><small>856.9 MB · 已通过 Apple Silicon 开发机测试</small>
+<button class="bp6-button bp6-intent-primary bp6-large" disabled>下载 Apple Silicon 版</button></article>
+<article class="bp6-card"><h2>Intel Mac</h2><p>Intel 处理器 · macOS 13.0 及以上</p><small>993.7 MB · 通过 Rosetta 测试，Intel 实机待验收</small>
+<button class="bp6-button bp6-intent-primary bp6-large" disabled>下载 Intel 版</button></article>
+</div>
+<div id="status" role="status" class="bp6-callout bp6-intent-primary">安装包尚未开放下载。发布后可在此页获取。</div>
+<section><h2>安装与首次打开</h2>
+<ol>
+<li>打开与芯片匹配的 DMG，将 RIP Lab 拖到“应用程序”，再从“应用程序”中打开。</li>
+<li>体验版使用本地临时签名，尚未通过 Apple 公证。若因无法验证开发者而受阻，仅在确认来源可信后，前往“系统设置 → 隐私与安全性”，按系统提示为 RIP Lab 选择“仍要打开”。<a href="https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac">查看 Apple 说明</a></li>
+<li>若没有此选项，或系统提示有害或已损坏，请停止安装。首次运行等待环境检查完成，进入 SIM 仿真或 TRAIN 训练。</li>
+</ol>
+<div class="bp6-callout bp6-intent-warning">本版限仿真与训练体验。实物控制尚待最终板端验收，请勿连接动力电源。GPT-OSS 可选，默认关闭。在线升级暂未启用。</div>
+</section>
+<footer>RIP Lab · <a href="./LICENSE.txt">Blueprint 6.25.1 许可</a></footer>
+</main>
+</body>
+</html>
